@@ -1,0 +1,281 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #0b0b0b;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #151515;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 2px solid #ffffff;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #cccccc;
+    font-size: 18px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background-color: #151515;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #999999;
+}
+
+section {
+    padding: 30px;
+    margin: 20px 0;
+}
+
+section h2 {
+    font-size: 28px;
+    border-left: 4px solid white;
+    padding-left: 12px;
+}
+
+section p {
+    line-height: 1.7;
+}
+
+.projeto {
+    background-color: #1a1a1a;
+    padding: 25px;
+    margin: 20px 0;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.projeto:hover {
+    transform: translateY(-5px);
+    border-color: white;
+}
+
+.projeto h3 {
+    color: white;
+    font-size: 22px;
+}
+
+.projeto p {
+    color: #cccccc;
+}
+
+.projetos-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.projeto {
+    background-color: #1a1a1a;
+    padding: 25px;
+    border: 1px solid #444;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.projeto:hover {
+    transform: translateY(-5px);
+    border-color: white;
+}
+
+.projeto h3 {
+    color: white;
+    margin-top: 0;
+}
+
+.projeto p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+/* BANNER PRINCIPAL */
+
+.banner {
+   background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.75)),
+            url("../imagens/arena-mrv.jpg") center/cover no-repeat;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 3px solid white;
+    padding: 40px 20px;
+}
+
+.banner-conteudo h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.destaque {
+    color: #cccccc;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.banner-conteudo p {
+    font-size: 18px;
+    color: #cccccc;
+}
+
+.banner-conteudo .galo {
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.botao-banner {
+    display: inline-block;
+    background: white;
+    color: black;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.botao-banner:hover {
+    background: #cccccc;
+    transform: scale(1.05);
+}
+
+.escudo-galo {
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .banner {
+        padding: 30px 10px;
+        min-height: auto;
+    }
+
+    .banner-conteudo h1 {
+        font-size: 32px;
+    }
+
+    .banner-conteudo p {
+        font-size: 16px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .projetos-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+#contato a {
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid white;
+    padding-bottom: 3px;
+    transition: 0.3s;
+}
+
+#contato a:hover {
+    color: #aaa;
+    border-color: #aaa;
+}
+
+/* Modo claro */
+body.modo-claro {
+    background-color: #f2f2f2;
+    color: #111;
+}
+
+body.modo-claro section {
+    background-color: #f2f2f2;
+}
+
+body.modo-claro .projeto {
+    background-color: #ffffff;
+    color: #111;
+    border-color: #ccc;
+}
+
+body.modo-claro nav {
+    background-color: #ddd;
+}
+
+body.modo-claro nav a {
+    color: #111;
+}
+
+body.modo-claro .banner h1 {
+    color: white;
+}
+
+#botao-tema {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    z-index: 1000;
+
+    background-color: #111;
+    color: white;
+    border: 1px solid white;
+    border-radius: 8px;
+
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#botao-tema:hover {
+    background-color: white;
+    color: black;
+}
+
+.banner {
+    position: relative;
+}
+
+.foto-perfil {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 3px solid white;
+
+    position: absolute;
+    top: 25px;
+    left: 30px;
+}
